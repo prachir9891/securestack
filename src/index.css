@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, sans-serif;
+    overflow-x: hidden;
+    background-color: #061326;
+    color: #e2e8f0;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Manrope', system-ui, sans-serif;
+    color: #ffffff;
+    letter-spacing: -0.02em;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #061326;
+  }
+}
+
+@layer utilities {
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+  .bg-grid-fintech {
+    background-image:
+      linear-gradient(to right, rgba(88, 167, 230, 0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(88, 167, 230, 0.06) 1px, transparent 1px);
+    background-size: 36px 36px;
+  }
+  .site-container {
+    width: 100%;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  @media (min-width: 640px) {
+    .site-container {
+      padding-left: 1.75rem;
+      padding-right: 1.75rem;
+    }
+  }
+  @media (min-width: 1024px) {
+    .site-container {
+      padding-left: 3rem;
+      padding-right: 3rem;
+    }
+  }
+  @media (min-width: 1536px) {
+    .site-container {
+      padding-left: 4.5rem;
+      padding-right: 4.5rem;
+    }
+  }
+  .animated-gradient-border {
+    position: relative;
+    background: linear-gradient(120deg, #0B2C53, #58A7E6, #80C327, #0B2C53);
+    background-size: 250% 250%;
+    animation: gradientShift 7s ease infinite;
+  }
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animated-gradient-border {
+    animation: none;
+  }
+}

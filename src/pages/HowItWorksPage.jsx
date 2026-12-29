@@ -1,0 +1,77 @@
+import React from 'react';
+import { Link } from 'react-router-dom';
+import { ArrowRight, CheckCircle2 } from 'lucide-react';
+import PageMeta from '../components/common/PageMeta';
+import SectionHeader from '../components/common/SectionHeader';
+import { PageTransition, Reveal } from '../components/common/MotionPrimitives';
+import ProcessTimeline from '../components/interactive/ProcessTimeline';
+import CtaBanner from '../components/common/CtaBanner';
+import { HOW_IT_WORKS_DATA } from '../data/solutionsData';
+
+export default function HowItWorksPage() {
+  return (
+    <PageTransition>
+      <PageMeta
+        title="How It Works | Smartphone Financing Workflow"
+        description="See how financed smartphones are enrolled, monitored with EMI reminders, and released cleanly upon final installment completion."
+      />
+
+      <section className="bg-surface-canvas border-b border-surface-border py-14 sm:py-20 bg-grid-fintech">
+        <div className="site-container text-center">
+          <SectionHeader
+            eyebrow={HOW_IT_WORKS_DATA.eyebrow}
+            title={HOW_IT_WORKS_DATA.title}
+            subtitle={HOW_IT_WORKS_DATA.subtitle}
+          />
+          <div className="mt-8 flex justify-center gap-3.5">
+            <Link
+              to="/contact"
+              className="inline-flex items-center gap-2 rounded-xl bg-brand-lime px-6 py-3 text-sm font-bold text-brand-navy-dark hover:bg-lime-400 transition-colors"
+            >
+              Book a Guided Walkthrough <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-16 sm:py-20 bg-surface-section">
+        <div className="site-container">
+          <ProcessTimeline />
+
+          <div className="mt-14 space-y-6">
+            {HOW_IT_WORKS_DATA.detailedSteps.map((item, idx) => (
+              <Reveal key={item.step} delay={idx * 0.05}>
+                <div className="rounded-3xl border border-surface-border bg-brand-navy-card p-6 sm:p-8 shadow-soft grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                  <div className="lg:col-span-5">
+                    <span className="inline-block rounded-full bg-brand-lime-soft border border-brand-lime-border px-3 py-1 text-xs font-bold text-brand-lime">
+                      {item.step}
+                    </span>
+                    <h3 className="mt-3 font-heading text-2xl font-extrabold text-white">
+                      {item.title}
+                    </h3>
+                    <p className="mt-2 text-sm sm:text-base text-slate-300 leading-relaxed">
+                      {item.summary}
+                    </p>
+                  </div>
+                  <div className="lg:col-span-7 rounded-2xl bg-surface-canvas border border-surface-border p-5 space-y-2.5">
+                    <div className="text-xs font-bold uppercase tracking-wider text-brand-sky">
+                      Operational Outcomes
+                    </div>
+                    {item.outcomes.map((outcome) => (
+                      <div key={outcome} className="flex items-start gap-2.5 text-sm text-slate-200">
+                        <CheckCircle2 className="h-4 w-4 shrink-0 text-brand-lime mt-0.5" />
+                        <span>{outcome}</span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <CtaBanner />
+    </PageTransition>
+  );
+}
