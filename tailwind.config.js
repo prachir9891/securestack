@@ -5,19 +5,20 @@ export default {
     extend: {
       colors: {
         brand: {
-          deep: '#030D2E',
-          royal: '#0A4DA2',
-          navy: '#061D4A',
-          amber: '#FF9E00',
-          'amber-hover': '#E58E00',
-          charcoal: '#0A0F1C',
-          sky: '#38BDF8',
+          deep: '#0B2C53',
+          royal: '#2472B8',
+          navy: '#071E3A',
+          amber: '#80C327',
+          'amber-hover': '#6EB01B',
+          charcoal: '#0B2C53',
+          sky: '#58A7E6',
           lime: '#80C327',
+          'lime-hover': '#6EB01B',
         },
         surface: {
           white: '#FFFFFF',
-          canvas: '#F8FAFC',
-          border: '#E2E8F0',
+          canvas: '#F7FAFE',
+          border: '#DCE7F3',
         },
       },
       fontFamily: {
@@ -25,9 +26,9 @@ export default {
         sans: ['Inter', 'system-ui', 'sans-serif'],
       },
       boxShadow: {
-        soft: '0 8px 30px -8px rgba(3, 13, 46, 0.08)',
-        elevated: '0 22px 50px -14px rgba(3, 13, 46, 0.22)',
-        amber: '0 10px 26px -6px rgba(255, 158, 0, 0.4)',
+        soft: '0 8px 30px -8px rgba(11, 44, 83, 0.09)',
+        elevated: '0 22px 50px -14px rgba(11, 44, 83, 0.22)',
+        amber: '0 10px 26px -6px rgba(128, 195, 39, 0.42)',
       },
       borderRadius: {
         '2xl': '1rem',

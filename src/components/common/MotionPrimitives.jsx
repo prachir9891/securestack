@@ -132,7 +132,7 @@ export function Tilt3DCard({ children, className = '', maxTilt = 4.5 }) {
             className="pointer-events-none absolute inset-0 rounded-3xl transition-opacity duration-300 z-20"
             style={{
               opacity: glare.opacity,
-              background: `radial-gradient(circle at ${glare.x}% ${glare.y}%, rgba(255, 158, 0, 0.35), transparent 60%)`,
+              background: `radial-gradient(circle at ${glare.x}% ${glare.y}%, rgba(128, 195, 39, 0.32), transparent 60%)`,
             }}
           />
         )}
@@ -153,8 +153,8 @@ export function AnimatedHeroWave() {
       className="pointer-events-none absolute right-0 bottom-0 h-44 w-[540px] opacity-25"
       aria-hidden="true"
     >
-      <path d="M700 220 H80 C250 150, 470 115, 700 15 Z" fill="#0A4DA2" />
-      <path d="M700 220 H260 C390 175, 540 145, 700 75 Z" fill="#FF9E00" />
+      <path d="M700 220 H80 C250 150, 470 115, 700 15 Z" fill="#58A7E6" />
+      <path d="M700 220 H260 C390 175, 540 145, 700 75 Z" fill="#80C327" />
     </motion.svg>
   );
 }

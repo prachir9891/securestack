@@ -27,7 +27,7 @@ const POSTS_PER_PAGE = 4;
 
 const CATEGORY_VISUALS = {
   'Device Management': {
-    headerBg: 'bg-gradient-to-br from-[#030D2E] via-[#062563] to-[#0A4DA2] text-white',
+    headerBg: 'bg-gradient-to-br from-[#071E3A] via-[#062563] to-[#58A7E6] text-white',
     pill: 'bg-brand-amber text-brand-charcoal',
     metaText: 'text-slate-200',
     Icon: ShieldCheck,
@@ -39,7 +39,7 @@ const CATEGORY_VISUALS = {
     Icon: Layers,
   },
   'Retail Operations': {
-    headerBg: 'bg-gradient-to-br from-amber-50 via-orange-50 to-yellow-100 text-brand-deep',
+    headerBg: 'bg-gradient-to-br from-sky-50 via-lime-50 to-blue-100 text-brand-deep',
     pill: 'bg-brand-amber text-brand-charcoal',
     metaText: 'text-slate-600',
     Icon: Store,

@@ -50,7 +50,7 @@ export default function ProcessTimeline() {
                   isCurrent
                     ? 'border-brand-deep bg-brand-deep text-white shadow-soft'
                     : isCompleted
-                    ? 'border-amber-200 bg-amber-50 text-brand-deep'
+                    ? 'border-lime-200 bg-lime-50 text-brand-deep'
                     : 'border-slate-200 bg-surface-canvas text-slate-600 hover:border-brand-royal'
                 }`}
               >

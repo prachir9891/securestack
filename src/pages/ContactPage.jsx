@@ -50,7 +50,7 @@ export default function ContactPage() {
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <div className="h-9 w-9 rounded-xl bg-amber-50 text-brand-amber flex items-center justify-center shrink-0">
+                  <div className="h-9 w-9 rounded-xl bg-lime-50 text-brand-amber flex items-center justify-center shrink-0">
                     <Phone className="h-4 w-4" />
                   </div>
                   <div className="text-sm">
@@ -75,7 +75,7 @@ export default function ContactPage() {
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <div className="h-9 w-9 rounded-xl bg-amber-50 text-brand-amber flex items-center justify-center shrink-0">
+                  <div className="h-9 w-9 rounded-xl bg-lime-50 text-brand-amber flex items-center justify-center shrink-0">
                     <Clock className="h-4 w-4" />
                   </div>
                   <div className="text-sm">

@@ -7,7 +7,7 @@ import { BRAND_NAME } from '../../config/brand';
 const BADGE_TONES = {
   lime: 'bg-emerald-50 text-emerald-800 border-emerald-200',
   sky: 'bg-blue-50 text-brand-royal border-blue-200',
-  amber: 'bg-amber-50 text-amber-900 border-amber-200',
+  amber: 'bg-lime-50 text-lime-900 border-lime-200',
   navy: 'bg-slate-100 text-brand-deep border-slate-200',
 };
 
@@ -90,7 +90,7 @@ export default function WorkspaceShowcase() {
                 {activeTab.description}
               </p>
             </div>
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-50 border border-amber-200 px-3 py-1 text-xs font-bold text-brand-deep self-start">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-lime-50 border border-lime-200 px-3 py-1 text-xs font-bold text-brand-deep self-start">
               <CheckCircle2 className="h-3.5 w-3.5 text-brand-amber" />
               Live UI Preview
             </span>

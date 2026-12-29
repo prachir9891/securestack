@@ -51,7 +51,7 @@ export default function AboutUsPage() {
           </Reveal>
 
           <Reveal delay={0.08}>
-            <div className="h-full rounded-3xl border border-amber-200 bg-amber-50/40 p-8 shadow-soft">
+            <div className="h-full rounded-3xl border border-lime-200 bg-lime-50/60 p-8 shadow-soft">
               <span className="text-xs font-bold uppercase tracking-wider text-brand-amber">
                 Direction
               </span>

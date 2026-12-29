@@ -21,10 +21,10 @@ const TONE_MAP = {
     Icon: BellRing,
   },
   amber: {
-    pill: 'bg-amber-50 text-amber-900 border-amber-200',
-    iconBg: 'bg-amber-500 text-white',
+    pill: 'bg-lime-50 text-amber-900 border-lime-200',
+    iconBg: 'bg-lime-500 text-white',
     ring: 'ring-amber-400/25',
-    statusBar: 'bg-amber-500',
+    statusBar: 'bg-lime-500',
     Icon: Lock,
   },
   navy: {

@@ -8,7 +8,7 @@
     font-family: 'Inter', system-ui, sans-serif;
     overflow-x: hidden;
     background-color: #ffffff;
-    color: #0a0f1c;
+    color: #0b2c53;
   }
 
   h1, h2, h3, h4, h5, h6 {
@@ -24,10 +24,10 @@
 
 @layer utilities {
   .bg-hero-gradient {
-    background: radial-gradient(circle at 80% 20%, #0A4DA2 0%, #062563 45%, #030D2E 100%);
+    background: radial-gradient(circle at 82% 20%, #1B5FA3 0%, #0B2C53 48%, #071E3A 100%);
   }
   .bg-cta-gradient {
-    background: linear-gradient(120deg, #030D2E 0%, #072C6E 55%, #0A4DA2 100%);
+    background: linear-gradient(120deg, #071E3A 0%, #0B2C53 55%, #1D63A8 100%);
   }
   .site-container {
     width: 100%;
