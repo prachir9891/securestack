@@ -927,16 +927,53 @@ export default function HomePage() {
       </section>
 
       {/* 6. FAQ ACCORDION SECTION */}
-      <section className="py-16 sm:py-24 bg-surface-canvas">
+      <section className="py-16 sm:py-24 bg-gradient-to-b from-surface-canvas via-blue-50/40 to-white">
         <div className="site-container">
-          <SectionHeader
-            eyebrow="Frequently Asked Questions"
-            title="Answers About Setup, Compatibility &amp; Compliance"
-            subtitle="Everything distributors, retailers, and lenders ask before launching."
-          />
-          <Reveal className="mt-10 max-w-4xl mx-auto">
-            <FaqAccordion items={HOME_FAQS} />
-          </Reveal>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+            {/* Left Editorial Support Card */}
+            <Reveal className="lg:col-span-4 lg:sticky lg:top-28 space-y-6">
+              <SectionHeader
+                align="left"
+                eyebrow="Frequently Asked Questions"
+                title="Answers About Setup, Keys &amp; Compliance"
+                subtitle="Everything distributors, retailers, and lenders ask before launching."
+              />
+
+              <div className="relative overflow-hidden rounded-3xl border border-brand-royal/20 bg-hero-gradient p-6 text-white shadow-elevated space-y-4">
+                <div className="pointer-events-none absolute -right-8 -top-8 h-32 w-32 rounded-full bg-brand-royal/25 blur-2xl" />
+                <div className="inline-flex items-center gap-2 rounded-full bg-white/10 border border-white/15 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-brand-amber">
+                  <span className="h-1.5 w-1.5 rounded-full bg-brand-amber animate-pulse" />
+                  Need Detailed Guidance?
+                </div>
+                <h3 className="font-heading text-xl font-extrabold text-white">
+                  Explore Full FAQ Directory or Talk to Our Desk
+                </h3>
+                <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                  Browse categorized questions or call our partner onboarding line for a live walkthrough.
+                </p>
+                <div className="flex flex-col sm:flex-row lg:flex-col gap-2.5 pt-1">
+                  <Link
+                    to="/faq"
+                    className="inline-flex items-center justify-center gap-2 rounded-full bg-brand-amber px-5 py-2.5 text-xs sm:text-sm font-extrabold text-brand-charcoal shadow-amber hover:bg-brand-amber-hover transition-colors"
+                  >
+                    Browse All FAQs <ArrowRight className="h-4 w-4" />
+                  </Link>
+                  <a
+                    href={`tel:${BRAND_CONFIG.CONTACT.PHONE}`}
+                    className="inline-flex items-center justify-center gap-2 rounded-full border border-white/20 bg-white/10 px-5 py-2.5 text-xs sm:text-sm font-bold text-white hover:bg-white/20 transition-colors"
+                  >
+                    <Phone className="h-3.5 w-3.5 text-brand-amber" />
+                    Call {BRAND_CONFIG.CONTACT.PHONE}
+                  </a>
+                </div>
+              </div>
+            </Reveal>
+
+            {/* Right Animated Light FAQ Cards */}
+            <div className="lg:col-span-8">
+              <FaqAccordion items={HOME_FAQS} showIndex />
+            </div>
+          </div>
         </div>
       </section>
 
