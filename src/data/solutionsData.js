@@ -210,6 +210,33 @@ export const RETAILER_DATA = {
     { step: '2', title: 'Install the Retailer Management App', desc: 'Sign in on your store Android tablet or smartphone in under two minutes.' },
     { step: '3', title: 'Enroll Your First Financed Sale', desc: 'Follow the on-screen checklist to register the device and schedule EMIs.' },
   ],
+  faqs: [
+    {
+      question: 'How fast can our counter staff enroll a financed smartphone?',
+      answer:
+        'A trained counter executive can complete IMEI binding, EMI schedule entry, and buyer consent confirmation in just a few minutes without slowing down checkout queues.',
+    },
+    {
+      question: 'What happens if our retail store runs low on digital activation keys?',
+      answer:
+        'You can monitor your live store key balance directly inside the mobile app and send an instant replenishment request to your assigned distributor anytime.',
+    },
+    {
+      question: 'How quickly does a customer phone unlock after paying an overdue EMI?',
+      answer:
+        'Once your store verifies the cash, UPI, or bank transfer reference inside the console, the unlock policy updates the handset promptly and restores normal device access.',
+    },
+    {
+      question: 'Can customers still make emergency calls if a device is restricted?',
+      answer:
+        'Yes. Even when an agreed overdue policy is active, emergency calling and your store payment/support contact screen remain accessible to the buyer.',
+    },
+    {
+      question: 'How do we remove device management once the final EMI clears?',
+      answer:
+        'After verifying the final installment in the customer ledger, authorized store staff mark the plan complete and release management controls cleanly.',
+    },
+  ],
 };
 
 export const NBFC_DATA = {

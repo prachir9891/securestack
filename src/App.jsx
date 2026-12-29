@@ -22,9 +22,9 @@ const NotFoundPage = lazy(() => import('./pages/NotFoundPage'));
 function RouteLoader() {
   return (
     <div className="min-h-[60vh] flex items-center justify-center bg-surface-canvas">
-      <div className="flex items-center gap-3 rounded-2xl border border-surface-border bg-brand-navy-card px-5 py-3 shadow-soft">
-        <span className="h-3 w-3 rounded-full bg-brand-lime animate-ping" />
-        <span className="text-sm font-semibold text-white">Loading workspace...</span>
+      <div className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-white px-5 py-3 shadow-soft">
+        <span className="h-3 w-3 rounded-full bg-brand-amber animate-ping" />
+        <span className="text-sm font-semibold text-brand-deep">Loading workspace...</span>
       </div>
     </div>
   );

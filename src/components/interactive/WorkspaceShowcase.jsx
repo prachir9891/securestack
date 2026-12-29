@@ -5,10 +5,10 @@ import { WORKSPACE_SCREENS } from '../../data/homeData';
 import { BRAND_NAME } from '../../config/brand';
 
 const BADGE_TONES = {
-  lime: 'bg-brand-lime-soft text-brand-lime border-brand-lime-border',
-  sky: 'bg-brand-sky-soft text-brand-sky border-brand-sky-border',
-  amber: 'bg-amber-500/15 text-amber-300 border-amber-400/35',
-  navy: 'bg-white/10 text-white border-white/20',
+  lime: 'bg-emerald-50 text-emerald-800 border-emerald-200',
+  sky: 'bg-blue-50 text-brand-royal border-blue-200',
+  amber: 'bg-amber-50 text-amber-900 border-amber-200',
+  navy: 'bg-slate-100 text-brand-deep border-slate-200',
 };
 
 export default function WorkspaceShowcase() {
@@ -20,7 +20,6 @@ export default function WorkspaceShowcase() {
 
   return (
     <div className="space-y-6">
-      {/* Screen Tabs + Desktop/Mobile Switch */}
       <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
         <div className="flex flex-wrap gap-2">
           {tabs.map((tab) => {
@@ -32,8 +31,8 @@ export default function WorkspaceShowcase() {
                 onClick={() => setActiveTabId(tab.id)}
                 className={`rounded-xl px-3.5 py-2 text-xs sm:text-sm font-semibold transition-all duration-200 ${
                   active
-                    ? 'bg-brand-lime text-brand-navy-dark shadow-glowLime font-bold'
-                    : 'bg-brand-navy-card border border-surface-border text-slate-300 hover:border-brand-sky hover:text-white'
+                    ? 'bg-brand-deep text-white shadow-soft'
+                    : 'bg-white border border-slate-200 text-slate-600 hover:border-brand-royal hover:text-brand-deep'
                 }`}
               >
                 {tab.label}
@@ -42,14 +41,14 @@ export default function WorkspaceShowcase() {
           })}
         </div>
 
-        <div className="inline-flex rounded-xl border border-surface-border bg-brand-navy-card p-1 self-start">
+        <div className="inline-flex rounded-xl border border-slate-200 bg-white p-1 self-start">
           <button
             type="button"
             onClick={() => setViewMode('desktop')}
             className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors ${
               viewMode === 'desktop'
-                ? 'bg-brand-navy-inset text-white border border-brand-sky-border'
-                : 'text-slate-400 hover:text-white'
+                ? 'bg-brand-deep text-white'
+                : 'text-slate-600 hover:text-brand-deep'
             }`}
           >
             <Monitor className="h-3.5 w-3.5" />
@@ -60,8 +59,8 @@ export default function WorkspaceShowcase() {
             onClick={() => setViewMode('mobile')}
             className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors ${
               viewMode === 'mobile'
-                ? 'bg-brand-navy-inset text-white border border-brand-sky-border'
-                : 'text-slate-400 hover:text-white'
+                ? 'bg-brand-deep text-white'
+                : 'text-slate-600 hover:text-brand-deep'
             }`}
           >
             <Smartphone className="h-3.5 w-3.5" />
@@ -70,66 +69,63 @@ export default function WorkspaceShowcase() {
         </div>
       </div>
 
-      {/* Interactive Preview Stage */}
       <AnimatePresence mode="wait">
         <motion.div
           key={`${activeTab.id}-${viewMode}`}
-          initial={{ opacity: 0, y: 10 }}
+          initial={{ opacity: 0, y: 8 }}
           animate={{ opacity: 1, y: 0 }}
-          exit={{ opacity: 0, y: -10 }}
-          transition={{ duration: 0.25 }}
-          className="rounded-3xl border border-surface-border bg-brand-navy-card p-5 sm:p-8 shadow-elevated"
+          exit={{ opacity: 0, y: -8 }}
+          transition={{ duration: 0.2 }}
+          className="rounded-3xl border border-slate-200 bg-white p-5 sm:p-8 shadow-elevated"
         >
-          <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-surface-border">
+          <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-slate-100">
             <div>
-              <span className="text-xs font-bold uppercase tracking-wider text-brand-sky">
-                Illustrative Workspace Module • {activeTab.label}
+              <span className="text-xs font-bold uppercase tracking-wider text-brand-royal">
+                Workspace Module • {activeTab.label}
               </span>
-              <h3 className="mt-1 font-heading text-xl sm:text-2xl font-extrabold text-white">
+              <h3 className="mt-1 font-heading text-xl sm:text-2xl font-extrabold text-brand-deep">
                 {activeTab.title}
               </h3>
-              <p className="mt-1.5 text-sm sm:text-base text-slate-300 max-w-3xl">
+              <p className="mt-1.5 text-sm sm:text-base text-slate-600 max-w-2xl">
                 {activeTab.description}
               </p>
             </div>
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-brand-lime-soft border border-brand-lime-border px-3 py-1 text-xs font-bold text-brand-lime self-start">
-              <CheckCircle2 className="h-3.5 w-3.5" />
-              Sample Preview UI
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-50 border border-amber-200 px-3 py-1 text-xs font-bold text-brand-deep self-start">
+              <CheckCircle2 className="h-3.5 w-3.5 text-brand-amber" />
+              Live UI Preview
             </span>
           </div>
 
           {viewMode === 'desktop' ? (
             <div className="mt-6 space-y-5">
-              {/* Top Metric Strip */}
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 {activeTab.metrics.map((m) => (
                   <div
                     key={m.label}
-                    className="rounded-2xl border border-surface-border bg-surface-canvas/80 p-4"
+                    className="rounded-2xl border border-slate-200 bg-surface-canvas p-4"
                   >
-                    <div className="text-xs font-medium text-slate-400">{m.label}</div>
-                    <div className="mt-1 font-heading text-base font-extrabold text-white">
+                    <div className="text-xs font-medium text-slate-500">{m.label}</div>
+                    <div className="mt-1 font-heading text-base font-extrabold text-brand-deep">
                       {m.value}
                     </div>
                   </div>
                 ))}
               </div>
 
-              {/* Console Table Preview */}
-              <div className="rounded-2xl border border-surface-border overflow-hidden">
-                <div className="bg-brand-navy-inset px-4 py-3 text-xs font-semibold text-white flex items-center justify-between border-b border-surface-border">
+              <div className="rounded-2xl border border-slate-200 overflow-hidden">
+                <div className="bg-brand-deep px-4 py-3 text-xs font-semibold text-white flex items-center justify-between">
                   <span>{BRAND_NAME} Web Console — {activeTab.label}</span>
-                  <span className="text-brand-lime">Illustrative Records</span>
+                  <span className="text-brand-amber">Sample Records</span>
                 </div>
-                <div className="divide-y divide-surface-border bg-surface-canvas/60">
+                <div className="divide-y divide-slate-100 bg-white">
                   {activeTab.rows.map((row, idx) => (
                     <div
                       key={idx}
-                      className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 px-4 py-3.5 text-sm hover:bg-white/5 transition-colors"
+                      className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 px-4 py-3.5 text-sm hover:bg-slate-50 transition-colors"
                     >
-                      <span className="font-semibold text-white">{row.col1}</span>
+                      <span className="font-semibold text-brand-deep">{row.col1}</span>
                       <div className="flex items-center justify-between sm:justify-end gap-4">
-                        <span className="text-xs text-slate-400 font-medium">{row.col2}</span>
+                        <span className="text-xs text-slate-500 font-medium">{row.col2}</span>
                         <span
                           className={`rounded-full border px-2.5 py-0.5 text-xs font-bold ${
                             BADGE_TONES[row.tone] || BADGE_TONES.navy
@@ -145,13 +141,13 @@ export default function WorkspaceShowcase() {
             </div>
           ) : (
             <div className="mt-6 flex justify-center">
-              <div className="w-full max-w-xs rounded-[2rem] border-[5px] border-brand-sky/50 bg-surface-canvas p-4 shadow-soft space-y-3">
-                <div className="mx-auto h-3 w-20 rounded-full bg-brand-navy-inset" />
+              <div className="w-full max-w-xs rounded-[2rem] border-[5px] border-brand-deep bg-surface-canvas p-4 shadow-soft space-y-3">
+                <div className="mx-auto h-3 w-20 rounded-full bg-brand-deep" />
                 <div className="text-center">
-                  <div className="text-[11px] font-bold uppercase text-brand-sky">
+                  <div className="text-[11px] font-bold uppercase text-brand-royal">
                     {BRAND_NAME} Mobile App
                   </div>
-                  <div className="font-heading text-sm font-extrabold text-white">
+                  <div className="font-heading text-sm font-extrabold text-brand-deep">
                     {activeTab.label}
                   </div>
                 </div>
@@ -159,11 +155,11 @@ export default function WorkspaceShowcase() {
                   {activeTab.rows.map((row, idx) => (
                     <div
                       key={idx}
-                      className="rounded-xl border border-surface-border bg-brand-navy-card p-3 space-y-1"
+                      className="rounded-xl border border-slate-200 bg-white p-3 space-y-1"
                     >
-                      <div className="text-xs font-bold text-white">{row.col1}</div>
+                      <div className="text-xs font-bold text-brand-deep">{row.col1}</div>
                       <div className="flex items-center justify-between text-[11px]">
-                        <span className="text-slate-400">{row.col2}</span>
+                        <span className="text-slate-500">{row.col2}</span>
                         <span
                           className={`rounded-full border px-2 py-0.5 font-bold ${
                             BADGE_TONES[row.tone] || BADGE_TONES.navy

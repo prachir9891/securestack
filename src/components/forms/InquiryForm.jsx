@@ -4,7 +4,7 @@ import { AlertCircle, CheckCircle2, Loader2, Send } from 'lucide-react';
 import { submitBusinessInquiry } from '../../services/api';
 
 const INPUT_CLASS =
-  'w-full rounded-xl border border-surface-border bg-surface-canvas px-4 py-2.5 text-sm text-white placeholder:text-slate-500 focus:border-brand-sky focus:bg-brand-navy-inset focus:outline-none focus:ring-2 focus:ring-brand-sky/25';
+  'w-full rounded-xl border border-slate-300 bg-surface-canvas px-4 py-2.5 text-sm text-brand-charcoal placeholder:text-slate-400 focus:border-brand-royal focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-royal/20';
 
 export default function InquiryForm({ defaultBusinessType = 'Retailer', submitLabel = 'Submit Business Inquiry' }) {
   const [serverError, setServerError] = useState('');
@@ -44,11 +44,11 @@ export default function InquiryForm({ defaultBusinessType = 'Retailer', submitLa
     <form
       onSubmit={handleSubmit(onSubmit)}
       noValidate
-      className="rounded-3xl border border-surface-border bg-brand-navy-card p-6 sm:p-8 shadow-elevated space-y-5"
+      className="rounded-3xl border border-slate-200 bg-white p-6 sm:p-8 shadow-elevated space-y-5"
     >
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
         <div>
-          <label htmlFor="fullName" className="block text-sm font-semibold text-white mb-1.5">
+          <label htmlFor="fullName" className="block text-sm font-semibold text-brand-deep mb-1.5">
             Full Name *
           </label>
           <input
@@ -62,12 +62,12 @@ export default function InquiryForm({ defaultBusinessType = 'Retailer', submitLa
             })}
           />
           {errors.fullName && (
-            <p className="mt-1 text-xs text-red-400">{errors.fullName.message}</p>
+            <p className="mt-1 text-xs text-red-600">{errors.fullName.message}</p>
           )}
         </div>
 
         <div>
-          <label htmlFor="companyName" className="block text-sm font-semibold text-white mb-1.5">
+          <label htmlFor="companyName" className="block text-sm font-semibold text-brand-deep mb-1.5">
             Company Name *
           </label>
           <input
@@ -80,12 +80,12 @@ export default function InquiryForm({ defaultBusinessType = 'Retailer', submitLa
             })}
           />
           {errors.companyName && (
-            <p className="mt-1 text-xs text-red-400">{errors.companyName.message}</p>
+            <p className="mt-1 text-xs text-red-600">{errors.companyName.message}</p>
           )}
         </div>
 
         <div>
-          <label htmlFor="businessEmail" className="block text-sm font-semibold text-white mb-1.5">
+          <label htmlFor="businessEmail" className="block text-sm font-semibold text-brand-deep mb-1.5">
             Business Email *
           </label>
           <input
@@ -102,12 +102,12 @@ export default function InquiryForm({ defaultBusinessType = 'Retailer', submitLa
             })}
           />
           {errors.businessEmail && (
-            <p className="mt-1 text-xs text-red-400">{errors.businessEmail.message}</p>
+            <p className="mt-1 text-xs text-red-600">{errors.businessEmail.message}</p>
           )}
         </div>
 
         <div>
-          <label htmlFor="phoneNumber" className="block text-sm font-semibold text-white mb-1.5">
+          <label htmlFor="phoneNumber" className="block text-sm font-semibold text-brand-deep mb-1.5">
             Phone Number *
           </label>
           <input
@@ -124,12 +124,12 @@ export default function InquiryForm({ defaultBusinessType = 'Retailer', submitLa
             })}
           />
           {errors.phoneNumber && (
-            <p className="mt-1 text-xs text-red-400">{errors.phoneNumber.message}</p>
+            <p className="mt-1 text-xs text-red-600">{errors.phoneNumber.message}</p>
           )}
         </div>
 
         <div>
-          <label htmlFor="businessType" className="block text-sm font-semibold text-white mb-1.5">
+          <label htmlFor="businessType" className="block text-sm font-semibold text-brand-deep mb-1.5">
             Business Type *
           </label>
           <select
@@ -146,7 +146,7 @@ export default function InquiryForm({ defaultBusinessType = 'Retailer', submitLa
         </div>
 
         <div>
-          <label htmlFor="cityState" className="block text-sm font-semibold text-white mb-1.5">
+          <label htmlFor="cityState" className="block text-sm font-semibold text-brand-deep mb-1.5">
             City and State *
           </label>
           <input
@@ -157,13 +157,13 @@ export default function InquiryForm({ defaultBusinessType = 'Retailer', submitLa
             {...register('cityState', { required: 'City and state are required.' })}
           />
           {errors.cityState && (
-            <p className="mt-1 text-xs text-red-400">{errors.cityState.message}</p>
+            <p className="mt-1 text-xs text-red-600">{errors.cityState.message}</p>
           )}
         </div>
       </div>
 
       <div>
-        <label htmlFor="deviceVolume" className="block text-sm font-semibold text-white mb-1.5">
+        <label htmlFor="deviceVolume" className="block text-sm font-semibold text-brand-deep mb-1.5">
           Estimated Monthly Device Volume *
         </label>
         <select
@@ -179,7 +179,7 @@ export default function InquiryForm({ defaultBusinessType = 'Retailer', submitLa
       </div>
 
       <div>
-        <label htmlFor="message" className="block text-sm font-semibold text-white mb-1.5">
+        <label htmlFor="message" className="block text-sm font-semibold text-brand-deep mb-1.5">
           Message *
         </label>
         <textarea
@@ -192,13 +192,13 @@ export default function InquiryForm({ defaultBusinessType = 'Retailer', submitLa
             minLength: { value: 10, message: 'Please provide at least 10 characters.' },
           })}
         />
-        {errors.message && <p className="mt-1 text-xs text-red-400">{errors.message.message}</p>}
+        {errors.message && <p className="mt-1 text-xs text-red-600">{errors.message.message}</p>}
       </div>
 
       {serverError && (
         <div
           role="alert"
-          className="flex items-start gap-2.5 rounded-xl border border-red-400/40 bg-red-500/10 p-3.5 text-sm text-red-200"
+          className="flex items-start gap-2.5 rounded-xl border border-red-200 bg-red-50 p-3.5 text-sm text-red-800"
         >
           <AlertCircle className="h-4 w-4 shrink-0 mt-0.5" />
           <span>{serverError}</span>
@@ -208,12 +208,12 @@ export default function InquiryForm({ defaultBusinessType = 'Retailer', submitLa
       {submitResult && (
         <div
           role="status"
-          className="flex items-start gap-2.5 rounded-xl border border-brand-lime-border bg-brand-lime-soft p-4 text-sm text-white"
+          className="flex items-start gap-2.5 rounded-xl border border-emerald-200 bg-emerald-50 p-4 text-sm text-brand-deep"
         >
-          <CheckCircle2 className="h-5 w-5 shrink-0 text-brand-lime mt-0.5" />
+          <CheckCircle2 className="h-5 w-5 shrink-0 text-emerald-600 mt-0.5" />
           <div>
-            <div className="font-bold text-brand-lime">Inquiry Recorded</div>
-            <p className="mt-0.5 text-xs text-slate-200 leading-relaxed">{submitResult.message}</p>
+            <div className="font-bold">Inquiry Recorded</div>
+            <p className="mt-0.5 text-xs text-slate-700 leading-relaxed">{submitResult.message}</p>
           </div>
         </div>
       )}
@@ -221,7 +221,7 @@ export default function InquiryForm({ defaultBusinessType = 'Retailer', submitLa
       <button
         type="submit"
         disabled={isSubmitting}
-        className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-brand-lime px-6 py-3.5 text-sm sm:text-base font-bold text-brand-navy-dark shadow-glowLime hover:bg-lime-400 transition-all duration-200 disabled:opacity-60"
+        className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-brand-amber px-6 py-3.5 text-sm sm:text-base font-extrabold text-brand-charcoal shadow-amber hover:bg-brand-amber-hover transition-all duration-200 disabled:opacity-60"
       >
         {isSubmitting ? (
           <>

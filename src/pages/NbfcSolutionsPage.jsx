@@ -12,7 +12,12 @@ import {
 } from 'lucide-react';
 import PageMeta from '../components/common/PageMeta';
 import SectionHeader from '../components/common/SectionHeader';
-import { PageTransition, Reveal } from '../components/common/MotionPrimitives';
+import {
+  AnimatedHeroWave,
+  PageTransition,
+  Reveal,
+  Tilt3DCard,
+} from '../components/common/MotionPrimitives';
 import CtaBanner from '../components/common/CtaBanner';
 import { NBFC_DATA } from '../data/solutionsData';
 import { BRAND_NAME } from '../config/brand';
@@ -34,23 +39,23 @@ export default function NbfcSolutionsPage() {
         description={`Connected device intelligence, repayment visibility, and configurable EMI policy governance for NBFCs and lending partners using ${BRAND_NAME}.`}
       />
 
-      <section className="bg-surface-canvas border-b border-surface-border py-14 sm:py-20 bg-grid-fintech">
-        <div className="site-container">
+      <section className="relative overflow-hidden bg-hero-gradient text-white py-14 sm:py-20">
+        <AnimatedHeroWave />
+        <div className="relative z-10 site-container">
           <div className="max-w-4xl">
-            <span className="inline-flex items-center gap-2 rounded-full border border-brand-sky-border bg-brand-sky-soft px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-brand-sky">
-              <span className="h-1.5 w-1.5 rounded-full bg-brand-lime" />
+            <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-brand-amber">
               {NBFC_DATA.eyebrow}
             </span>
             <h1 className="mt-4 font-heading text-4xl sm:text-5xl font-extrabold text-white leading-tight">
               {NBFC_DATA.title}
             </h1>
-            <p className="mt-5 text-base sm:text-lg text-slate-300 leading-relaxed">
+            <p className="mt-5 text-base sm:text-lg text-slate-200 leading-relaxed">
               {NBFC_DATA.subtitle}
             </p>
             <div className="mt-7 flex flex-wrap gap-3.5">
               <Link
                 to="/contact"
-                className="inline-flex items-center gap-2 rounded-xl bg-brand-lime px-6 py-3.5 text-sm font-bold text-brand-navy-dark hover:bg-lime-400 transition-colors"
+                className="inline-flex items-center gap-2 rounded-full bg-brand-amber px-6 py-3.5 text-sm font-extrabold text-brand-charcoal shadow-amber hover:bg-brand-amber-hover transition-colors"
               >
                 Schedule Lending Architecture Call <ArrowRight className="h-4 w-4" />
               </Link>
@@ -59,7 +64,7 @@ export default function NbfcSolutionsPage() {
         </div>
       </section>
 
-      <section className="py-16 sm:py-20 bg-surface-section">
+      <section className="py-16 sm:py-20 bg-white">
         <div className="site-container">
           <SectionHeader
             eyebrow="Portfolio Oversight"
@@ -72,22 +77,24 @@ export default function NbfcSolutionsPage() {
               const Icon = NBFC_ICONS[item.icon] || Eye;
               return (
                 <Reveal key={item.title} delay={idx * 0.05}>
-                  <div className="h-full rounded-3xl border border-surface-border bg-brand-navy-card p-6 shadow-soft hover:border-brand-sky hover:shadow-elevated transition-all duration-300">
-                    <div className="h-11 w-11 rounded-2xl bg-brand-sky-soft border border-brand-sky-border text-brand-lime flex items-center justify-center">
-                      <Icon className="h-5 w-5" />
+                  <Tilt3DCard maxTilt={3.5}>
+                    <div className="h-full rounded-3xl border border-slate-200 bg-surface-canvas p-6 shadow-soft hover:border-brand-royal transition-all duration-200">
+                      <div className="h-11 w-11 rounded-2xl bg-brand-deep text-brand-amber flex items-center justify-center">
+                        <Icon className="h-5 w-5" />
+                      </div>
+                      <h3 className="mt-4 font-heading text-lg font-extrabold text-brand-deep">
+                        {item.title}
+                      </h3>
+                      <p className="mt-2 text-sm text-slate-600 leading-relaxed">{item.description}</p>
                     </div>
-                    <h3 className="mt-4 font-heading text-lg font-extrabold text-white">
-                      {item.title}
-                    </h3>
-                    <p className="mt-2 text-sm text-slate-300 leading-relaxed">{item.description}</p>
-                  </div>
+                  </Tilt3DCard>
                 </Reveal>
               );
             })}
           </div>
 
-          <div className="mt-10 rounded-2xl border border-brand-sky-border bg-brand-sky-soft p-5 flex items-start gap-3 text-sm text-slate-200">
-            <Info className="h-5 w-5 shrink-0 text-brand-sky mt-0.5" />
+          <div className="mt-10 rounded-2xl border border-blue-200 bg-blue-50 p-5 flex items-start gap-3 text-sm text-brand-deep">
+            <Info className="h-5 w-5 shrink-0 text-brand-royal mt-0.5" />
             <p>{NBFC_DATA.governanceNote}</p>
           </div>
         </div>
