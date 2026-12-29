@@ -72,7 +72,7 @@ export default function FaqPage() {
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search questions (e.g., keys, reminder, unlock, final EMI)..."
                 aria-label="Search frequently asked questions"
-                className="w-full rounded-full border border-white/20 bg-[#071E3A]/80 pl-12 pr-5 py-3.5 text-sm text-white placeholder:text-slate-400 shadow-elevated backdrop-blur-md focus:border-brand-amber focus:outline-none focus:ring-2 focus:ring-brand-amber/30"
+                className="w-full rounded-full border border-white/20 bg-[#030D2E]/80 pl-12 pr-5 py-3.5 text-sm text-white placeholder:text-slate-400 shadow-elevated backdrop-blur-md focus:border-brand-amber focus:outline-none focus:ring-2 focus:ring-brand-amber/30"
               />
             </div>
           </div>
@@ -80,7 +80,7 @@ export default function FaqPage() {
       </section>
 
       {/* Dark Interactive Q&A Directory */}
-      <section className="py-14 sm:py-20 bg-[#071E3A] text-white min-h-[55vh]">
+      <section className="py-14 sm:py-20 bg-[#030D2E] text-white min-h-[55vh]">
         <div className="site-container space-y-10">
           {/* Category Filter Pills with Animated Sliding Highlight */}
           <div className="flex flex-wrap justify-center gap-2">
@@ -119,7 +119,7 @@ export default function FaqPage() {
                   initial={{ opacity: 0, y: 10 }}
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -10 }}
-                  className="rounded-3xl border border-white/15 bg-[#0C305B] p-10 text-center space-y-4"
+                  className="rounded-3xl border border-white/15 bg-[#071A3E] p-10 text-center space-y-4"
                 >
                   <p className="font-heading text-xl font-bold text-white">
                     No matching questions found for &ldquo;{searchQuery}&rdquo;.
@@ -167,7 +167,7 @@ export default function FaqPage() {
 
             {/* Still Have Questions Dark Support Card */}
             <Reveal>
-              <div className="rounded-3xl border border-white/15 bg-gradient-to-br from-[#103D75] to-[#0B2C53] p-7 sm:p-9 shadow-elevated flex flex-col md:flex-row md:items-center justify-between gap-6">
+              <div className="rounded-3xl border border-white/15 bg-gradient-to-br from-[#0A2B66] to-[#06183D] p-7 sm:p-9 shadow-elevated flex flex-col md:flex-row md:items-center justify-between gap-6">
                 <div className="space-y-2 max-w-xl">
                   <span className="text-xs font-bold uppercase tracking-wider text-brand-amber">
                     Direct Partner Desk

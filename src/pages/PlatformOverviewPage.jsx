@@ -75,7 +75,7 @@ export default function PlatformOverviewPage() {
       </section>
 
       {/* Core Architecture — Attractive Dark Fintech Pillar Cards */}
-      <section className="py-16 sm:py-24 bg-[#071E3A] text-white border-b border-white/10 relative overflow-hidden">
+      <section className="py-16 sm:py-24 bg-[#030D2E] text-white border-b border-white/10 relative overflow-hidden">
         <div className="pointer-events-none absolute -top-24 left-1/4 h-72 w-72 rounded-full bg-brand-royal/20 blur-3xl" />
         <div className="pointer-events-none absolute -bottom-24 right-1/4 h-72 w-72 rounded-full bg-brand-amber/10 blur-3xl" />
 
@@ -96,7 +96,7 @@ export default function PlatformOverviewPage() {
               return (
                 <StaggerItem key={pillar.title}>
                   <Tilt3DCard maxTilt={4}>
-                    <div className="group relative h-full overflow-hidden rounded-3xl border border-white/15 bg-gradient-to-br from-[#0D3361] to-[#071E3A] shadow-elevated hover:border-brand-amber/80 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div className="group relative h-full overflow-hidden rounded-3xl border border-white/15 bg-gradient-to-br from-[#071D49] to-[#04112E] shadow-elevated hover:border-brand-amber/80 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
                       {/* Animated Top Gradient Accent Bar */}
                       <div className="h-1.5 w-full bg-gradient-to-r from-brand-royal via-brand-sky to-brand-amber opacity-80 group-hover:opacity-100 transition-opacity" />
 
@@ -107,7 +107,7 @@ export default function PlatformOverviewPage() {
                         aria-hidden="true"
                         className="pointer-events-none absolute -right-5 -bottom-5 h-32 w-32 opacity-10 transition-transform duration-500 group-hover:rotate-12 group-hover:scale-110"
                       >
-                        <polygon points="32,4 58,19 58,45 32,60 6,45 6,19" stroke="#80C327" strokeWidth="3" />
+                        <polygon points="32,4 58,19 58,45 32,60 6,45 6,19" stroke="#FF9E00" strokeWidth="3" />
                         <polygon points="32,14 48,23 48,41 32,50 16,41 16,23" stroke="#38BDF8" strokeWidth="2" />
                       </svg>
 
@@ -194,7 +194,7 @@ export default function PlatformOverviewPage() {
                         aria-pressed={isSelected}
                         className={`group w-full h-full text-left rounded-3xl border p-6 sm:p-8 transition-all duration-200 flex flex-col justify-between space-y-5 ${
                           isSelected
-                            ? 'border-brand-amber bg-gradient-to-br from-[#134782] to-[#071E3A] text-white shadow-elevated ring-2 ring-brand-amber/40 -translate-y-1.5'
+                            ? 'border-brand-amber bg-gradient-to-br from-[#0A3A82] to-[#030D2E] text-white shadow-elevated ring-2 ring-brand-amber/40 -translate-y-1.5'
                             : 'border-slate-200 bg-white text-brand-deep shadow-soft hover:border-brand-royal hover:-translate-y-1'
                         }`}
                       >

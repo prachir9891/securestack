@@ -8,7 +8,7 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="relative w-full overflow-hidden bg-[#071E3A] text-slate-300 border-t border-white/10">
+    <footer className="relative w-full overflow-hidden bg-[#030D2E] text-slate-300 border-t border-white/10">
       {/* Top gradient accent stripe */}
       <div className="h-1 w-full bg-gradient-to-r from-brand-amber via-brand-royal to-brand-amber" />
 
@@ -20,8 +20,8 @@ export default function Footer() {
         className="pointer-events-none absolute right-0 top-0 h-44 w-96 opacity-15"
         aria-hidden="true"
       >
-        <path d="M500 0 H120 C240 65, 370 95, 500 165 Z" fill="#58A7E6" />
-        <path d="M500 0 H250 C330 45, 415 70, 500 115 Z" fill="#80C327" />
+        <path d="M500 0 H120 C240 65, 370 95, 500 165 Z" fill="#0A4DA2" />
+        <path d="M500 0 H250 C330 45, 415 70, 500 115 Z" fill="#FF9E00" />
       </svg>
 
       <div className="relative z-10 site-container py-14 sm:py-20">

@@ -202,8 +202,8 @@ export default function HomePage() {
           className="pointer-events-none absolute right-0 bottom-0 h-56 w-[640px] opacity-25"
           aria-hidden="true"
         >
-          <path d="M700 260 H80 C250 180, 470 140, 700 20 Z" fill="#58A7E6" />
-          <path d="M700 260 H260 C390 205, 540 175, 700 95 Z" fill="#80C327" />
+          <path d="M700 260 H80 C250 180, 470 140, 700 20 Z" fill="#0A4DA2" />
+          <path d="M700 260 H260 C390 205, 540 175, 700 95 Z" fill="#FF9E00" />
         </motion.svg>
 
         <div className="relative z-10 site-container">
@@ -291,7 +291,7 @@ export default function HomePage() {
       </section>
 
       {/* SMOOTH CAPABILITY TICKER STRIP */}
-      <div className="w-full overflow-hidden bg-[#071E3A] border-y border-white/10 py-3.5">
+      <div className="w-full overflow-hidden bg-[#030D2E] border-y border-white/10 py-3.5">
         <motion.div
           animate={reduceMotion ? {} : { x: ['0%', '-50%'] }}
           transition={{ duration: 28, repeat: Infinity, ease: 'linear' }}
@@ -474,7 +474,7 @@ export default function HomePage() {
                         className="h-full rounded-full bg-brand-royal"
                       />
                     </div>
-                    <div className="rounded-xl bg-lime-50 border border-lime-200 px-3 py-2 text-xs font-bold text-brand-deep flex items-center justify-between">
+                    <div className="rounded-xl bg-amber-50 border border-amber-200 px-3 py-2 text-xs font-bold text-brand-deep flex items-center justify-between">
                       <span>{activeKeyBatch.log}</span>
                       <CheckCircle2 className="h-3.5 w-3.5 text-brand-amber" />
                     </div>
@@ -636,7 +636,7 @@ export default function HomePage() {
       </section>
 
       {/* 3. HOW IT WORKS (4-Step Interactive Dark Cards) */}
-      <section id="how-it-works" className="py-16 sm:py-24 bg-[#071E3A] text-white border-y border-white/10 relative overflow-hidden">
+      <section id="how-it-works" className="py-16 sm:py-24 bg-[#030D2E] text-white border-y border-white/10 relative overflow-hidden">
         <div className="pointer-events-none absolute -top-24 right-1/4 h-72 w-72 rounded-full bg-brand-royal/20 blur-3xl" />
         <div className="relative z-10 site-container">
           <SectionHeader
@@ -672,8 +672,8 @@ export default function HomePage() {
                         aria-pressed={isSelected}
                         className={`group w-full h-full text-left rounded-3xl border p-6 transition-all duration-200 flex flex-col justify-between space-y-4 ${
                           isSelected
-                            ? 'border-brand-amber bg-gradient-to-br from-[#134782] to-[#0B2C53] shadow-amber ring-2 ring-brand-amber/40 -translate-y-1.5'
-                            : 'border-white/15 bg-gradient-to-br from-[#0D3361] to-[#071E3A] hover:border-brand-amber/70 hover:-translate-y-1 hover:shadow-elevated'
+                            ? 'border-brand-amber bg-gradient-to-br from-[#0A3A82] to-[#051842] shadow-amber ring-2 ring-brand-amber/40 -translate-y-1.5'
+                            : 'border-white/15 bg-gradient-to-br from-[#071D49] to-[#04112E] hover:border-brand-amber/70 hover:-translate-y-1 hover:shadow-elevated'
                         }`}
                       >
                         <div className="space-y-3">
@@ -732,7 +732,7 @@ export default function HomePage() {
               animate={{ opacity: 1, y: 0 }}
               exit={reduceMotion ? { opacity: 1 } : { opacity: 0, y: -8 }}
               transition={{ duration: 0.2 }}
-              className="mt-8 rounded-2xl border border-white/15 bg-[#0D3361]/90 p-5 sm:p-6 flex flex-col md:flex-row md:items-center justify-between gap-4 shadow-elevated"
+              className="mt-8 rounded-2xl border border-white/15 bg-[#071D49]/90 p-5 sm:p-6 flex flex-col md:flex-row md:items-center justify-between gap-4 shadow-elevated"
             >
               <div className="space-y-1">
                 <div className="text-xs font-bold uppercase tracking-wider text-brand-amber">

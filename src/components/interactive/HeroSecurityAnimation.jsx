@@ -80,7 +80,7 @@ export default function HeroSecurityAnimation() {
   return (
     <div className="relative mx-auto w-full max-w-lg flex flex-col items-center">
       <Tilt3DCard maxTilt={4} className="w-full">
-        <div className="relative overflow-hidden rounded-3xl border border-white/20 bg-gradient-to-br from-[#0B2C53]/90 via-[#082242]/95 to-[#071E3A] p-5 sm:p-7 shadow-elevated backdrop-blur-md">
+        <div className="relative overflow-hidden rounded-3xl border border-white/20 bg-gradient-to-br from-[#072154]/90 via-[#041436]/95 to-[#030D2E] p-5 sm:p-7 shadow-elevated backdrop-blur-md">
           {/* Subtle grid background */}
           <div
             aria-hidden="true"
@@ -145,7 +145,7 @@ export default function HeroSecurityAnimation() {
                     strokeWidth="1.2"
                     strokeDasharray="6 8"
                   />
-                  <circle cx="110" cy="8" r="4" fill="#80C327" />
+                  <circle cx="110" cy="8" r="4" fill="#FF9E00" />
                   <circle cx="212" cy="110" r="3.5" fill="#38BDF8" />
                 </g>
 
@@ -158,7 +158,7 @@ export default function HeroSecurityAnimation() {
                     stroke={
                       isProtected
                         ? 'rgba(16, 185, 129, 0.35)'
-                        : 'rgba(128, 195, 39, 0.4)'
+                        : 'rgba(255, 158, 0, 0.4)'
                     }
                     strokeWidth="1.5"
                     strokeDasharray="14 6"
@@ -172,14 +172,14 @@ export default function HeroSecurityAnimation() {
                 <svg viewBox="0 0 100 100" className="h-full w-full drop-shadow-lg" aria-hidden="true">
                   <defs>
                     <linearGradient id="secShieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                      <stop offset="0%" stopColor="#58A7E6" />
-                      <stop offset="100%" stopColor="#071E3A" />
+                      <stop offset="0%" stopColor="#0A4DA2" />
+                      <stop offset="100%" stopColor="#030D2E" />
                     </linearGradient>
                   </defs>
                   <polygon
                     points="50,4 90,27 90,73 50,96 10,73 10,27"
                     fill="url(#secShieldGrad)"
-                    stroke={isProtected ? '#38BDF8' : '#80C327'}
+                    stroke={isProtected ? '#38BDF8' : '#FF9E00'}
                     strokeWidth="2.5"
                   />
                 </svg>
@@ -248,7 +248,7 @@ export default function HeroSecurityAnimation() {
                   transition={{ duration: 0.22, delay: idx * 0.04 }}
                   className="rounded-2xl border border-white/10 bg-white/5 px-3.5 py-2.5 flex items-center gap-2.5"
                 >
-                  <div className="h-8 w-8 rounded-xl bg-[#071E3A] border border-white/15 flex items-center justify-center shrink-0">
+                  <div className="h-8 w-8 rounded-xl bg-[#030D2E] border border-white/15 flex items-center justify-center shrink-0">
                     <NodeIcon
                       className={`h-4 w-4 ${
                         isProtected ? 'text-sky-300' : 'text-brand-amber'

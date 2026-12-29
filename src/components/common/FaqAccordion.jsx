@@ -22,8 +22,8 @@ export default function FaqAccordion({ items, dark = false, showIndex = false })
               transition={{ duration: 0.28, delay: Math.min(idx * 0.04, 0.25) }}
               className={`group relative overflow-hidden rounded-2xl border transition-all duration-200 ${
                 isOpen
-                  ? 'border-brand-amber bg-gradient-to-br from-[#134782] to-[#0B2C53] shadow-elevated'
-                  : 'border-white/15 bg-[#0C305B]/85 hover:border-brand-sky/50 hover:bg-[#113C70]'
+                  ? 'border-brand-amber bg-gradient-to-br from-[#0B2D6B] to-[#06183D] shadow-elevated'
+                  : 'border-white/15 bg-[#071A3E]/85 hover:border-brand-sky/50 hover:bg-[#09214E]'
               }`}
             >
               {/* Active left amber accent bar */}
@@ -82,7 +82,7 @@ export default function FaqAccordion({ items, dark = false, showIndex = false })
                     className="overflow-hidden"
                   >
                     <div className="px-5 sm:px-6 pb-5 pt-1">
-                      <div className="rounded-xl border border-white/10 bg-[#071E3A]/80 p-4 sm:p-5 space-y-2">
+                      <div className="rounded-xl border border-white/10 bg-[#030D2E]/80 p-4 sm:p-5 space-y-2">
                         <div className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-brand-amber">
                           <HelpCircle className="h-3.5 w-3.5" />
                           Answer

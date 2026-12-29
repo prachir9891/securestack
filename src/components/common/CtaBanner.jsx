@@ -23,7 +23,7 @@ export default function CtaBanner({
         className="pointer-events-none absolute right-0 bottom-0 h-48 w-[560px] opacity-25"
         aria-hidden="true"
       >
-        <path d="M600 180 H80 C220 115, 420 90, 600 15 Z" fill="#80C327" />
+        <path d="M600 180 H80 C220 115, 420 90, 600 15 Z" fill="#FF9E00" />
       </motion.svg>
       <div className="pointer-events-none absolute -top-24 -left-24 h-64 w-64 rounded-full bg-brand-sky/15 blur-3xl" />
 

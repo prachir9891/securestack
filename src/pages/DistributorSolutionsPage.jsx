@@ -87,7 +87,7 @@ export default function DistributorSolutionsPage() {
                       Territory &amp; Key Allocation Desk
                     </div>
                   </div>
-                  <span className="inline-flex items-center gap-1.5 rounded-full bg-lime-50 border border-lime-200 px-3 py-1 text-xs font-bold text-brand-deep">
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-50 border border-amber-200 px-3 py-1 text-xs font-bold text-brand-deep">
                     <span className="h-1.5 w-1.5 rounded-full bg-brand-amber animate-pulse" />
                     Sample View
                   </span>
@@ -118,7 +118,7 @@ export default function DistributorSolutionsPage() {
                   </div>
                   <div className="flex items-center justify-between rounded-xl bg-white px-3.5 py-2.5 border border-slate-200">
                     <span className="font-semibold text-brand-deep">Metro Electronics Counter</span>
-                    <span className="rounded-full bg-lime-50 border border-lime-200 px-2.5 py-0.5 font-bold text-lime-800">
+                    <span className="rounded-full bg-amber-50 border border-amber-200 px-2.5 py-0.5 font-bold text-amber-800">
                       Low-Balance Alert
                     </span>
                   </div>
@@ -154,13 +154,13 @@ export default function DistributorSolutionsPage() {
                       {/* Soft Pastel Corner Circle Decoration */}
                       <div
                         aria-hidden="true"
-                        className="pointer-events-none absolute -right-10 -bottom-10 h-36 w-36 rounded-full bg-gradient-to-br from-blue-50 to-lime-50 transition-transform duration-500 group-hover:scale-125"
+                        className="pointer-events-none absolute -right-10 -bottom-10 h-36 w-36 rounded-full bg-gradient-to-br from-blue-50 to-amber-50 transition-transform duration-500 group-hover:scale-125"
                       />
 
                       <div className="relative z-10 p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-5">
                         <div>
                           <div className="flex items-center justify-between gap-3">
-                            <div className="h-12 w-12 rounded-2xl bg-gradient-to-br from-blue-50 via-white to-lime-50 border border-blue-200/80 text-brand-royal flex items-center justify-center shadow-2xs transition-transform duration-200 group-hover:scale-110">
+                            <div className="h-12 w-12 rounded-2xl bg-gradient-to-br from-blue-50 via-white to-amber-50 border border-blue-200/80 text-brand-royal flex items-center justify-center shadow-2xs transition-transform duration-200 group-hover:scale-110">
                               <Icon className="h-6 w-6 text-brand-royal group-hover:text-brand-amber transition-colors" />
                             </div>
                             <span className="rounded-full bg-blue-50 border border-blue-100 px-3 py-1 text-[11px] font-bold text-brand-royal">
@@ -229,7 +229,7 @@ export default function DistributorSolutionsPage() {
                         aria-pressed={isSelected}
                         className={`group w-full h-full text-left rounded-3xl border p-6 sm:p-7 transition-all duration-200 flex flex-col justify-between space-y-4 ${
                           isSelected
-                            ? 'border-brand-royal bg-gradient-to-br from-white via-blue-50/40 to-lime-50/70 shadow-elevated ring-2 ring-brand-royal/20 -translate-y-1.5'
+                            ? 'border-brand-royal bg-gradient-to-br from-white via-blue-50/40 to-amber-50/50 shadow-elevated ring-2 ring-brand-royal/20 -translate-y-1.5'
                             : 'border-slate-200 bg-surface-canvas hover:bg-white hover:border-brand-royal/60 hover:-translate-y-1 shadow-soft'
                         }`}
                       >

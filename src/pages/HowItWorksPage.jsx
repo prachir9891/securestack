@@ -45,7 +45,7 @@ export default function HowItWorksPage() {
               <Reveal key={item.step} delay={idx * 0.05}>
                 <div className="rounded-3xl border border-slate-200 bg-white p-6 sm:p-8 shadow-soft grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
                   <div className="lg:col-span-5">
-                    <span className="inline-block rounded-full bg-lime-50 border border-lime-200 px-3 py-1 text-xs font-bold text-brand-deep">
+                    <span className="inline-block rounded-full bg-amber-50 border border-amber-200 px-3 py-1 text-xs font-bold text-brand-deep">
                       {item.step}
                     </span>
                     <h3 className="mt-3 font-heading text-2xl font-extrabold text-brand-deep">

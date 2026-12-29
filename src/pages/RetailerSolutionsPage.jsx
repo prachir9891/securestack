@@ -168,7 +168,7 @@ export default function RetailerSolutionsPage() {
                         className="overflow-hidden"
                       >
                         <div className="px-5 sm:px-6 pb-6 pt-1">
-                          <div className="rounded-xl bg-gradient-to-br from-blue-50/70 to-lime-50/70 border border-blue-100 p-4 text-sm sm:text-base text-slate-700 leading-relaxed">
+                          <div className="rounded-xl bg-gradient-to-br from-blue-50/70 to-amber-50/50 border border-blue-100 p-4 text-sm sm:text-base text-slate-700 leading-relaxed">
                             {feat.details}
                           </div>
                         </div>
@@ -253,7 +253,7 @@ export default function RetailerSolutionsPage() {
                         className={`h-9 w-9 rounded-2xl text-xs font-extrabold flex items-center justify-center shrink-0 transition-all duration-200 ${
                           isOpen
                             ? 'bg-brand-amber text-brand-charcoal shadow-amber scale-105'
-                            : 'bg-gradient-to-br from-blue-50 to-lime-50 text-brand-royal border border-blue-200/80 group-hover:scale-105'
+                            : 'bg-gradient-to-br from-blue-50 to-amber-50 text-brand-royal border border-blue-200/80 group-hover:scale-105'
                         }`}
                       >
                         Q{idx + 1}
@@ -284,7 +284,7 @@ export default function RetailerSolutionsPage() {
                         className="overflow-hidden"
                       >
                         <div className="px-5 sm:px-7 pb-6 pt-1">
-                          <div className="rounded-2xl border border-blue-100 bg-gradient-to-br from-blue-50/70 via-white to-lime-50/70 p-4 sm:p-5 space-y-2">
+                          <div className="rounded-2xl border border-blue-100 bg-gradient-to-br from-blue-50/70 via-white to-amber-50/50 p-4 sm:p-5 space-y-2">
                             <div className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-brand-royal">
                               <HelpCircle className="h-3.5 w-3.5 text-brand-amber" />
                               Store Workflow Answer
