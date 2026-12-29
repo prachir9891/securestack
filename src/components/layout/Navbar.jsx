@@ -171,7 +171,7 @@ export default function Navbar() {
                 <img
                   src={logoImg}
                   alt={`${BRAND_NAME} — Protect, Manage, Simplify`}
-                  className="h-14 sm:h-[72px] w-auto object-contain transition-transform duration-300 group-hover:scale-[1.04]"
+                  className="h-10 sm:h-12 lg:h-14 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03]"
                 />
                 <span
                   aria-hidden="true"
@@ -345,7 +345,7 @@ export default function Navbar() {
                   <img
                     src={logoImg}
                     alt={`${BRAND_NAME} — Protect, Manage, Simplify`}
-                    className="h-11 w-auto object-contain"
+                    className="h-9 w-auto object-contain"
                   />
                   <button
                     type="button"

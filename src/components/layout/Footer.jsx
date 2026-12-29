@@ -30,14 +30,14 @@ export default function Footer() {
           <div className="lg:col-span-5 space-y-6">
             <Link
               to="/"
-              className="group inline-block relative rounded-3xl focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-amber"
+              className="group block w-full max-w-[430px] relative rounded-3xl focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-amber"
             >
-              <div className="pointer-events-none absolute -inset-1 rounded-3xl bg-gradient-to-r from-brand-amber/40 via-brand-royal/40 to-brand-sky/40 blur-md opacity-70 group-hover:opacity-100 transition-opacity duration-300" />
-              <div className="relative rounded-3xl bg-white px-5 py-3 sm:px-6 sm:py-3.5 shadow-elevated border border-white/30 transition-transform duration-300 group-hover:-translate-y-1">
+              <div className="pointer-events-none absolute -inset-1 rounded-3xl bg-gradient-to-r from-brand-amber/45 via-brand-royal/45 to-brand-sky/40 blur-md opacity-75 group-hover:opacity-100 transition-opacity duration-300" />
+              <div className="relative overflow-hidden rounded-3xl bg-white px-5 py-4 sm:px-7 sm:py-5 shadow-elevated border border-white/40 transition-transform duration-300 group-hover:-translate-y-1">
                 <img
                   src={logoImg}
                   alt={`${BRAND_NAME} — Protect, Manage, Simplify`}
-                  className="h-24 sm:h-28 w-auto object-contain"
+                  className="w-full h-auto max-h-28 sm:max-h-32 object-contain"
                 />
               </div>
             </Link>
